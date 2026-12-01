@@ -1,0 +1,21 @@
+zone,quantity,value
+West,n,51
+West,axial mean,N117.7°E
+West,95% interval,N89.6°E to N150.1°E
+West,R,0.23
+West,Rayleigh p,0.0536
+West,length-weighted p,0.0904
+West,mean angle to stream (expected),49.8 (48.2)
+West,stream permutation p,0.6778
+East,n,72
+East,axial mean,N15.8°E
+East,95% interval,N4.4°E to N29.3°E
+East,R,0.4
+East,Rayleigh p,0.0
+East,length-weighted p,0.0003
+East,mean angle to stream (expected),21.2 (34.8)
+East,stream permutation p,0.0001
+East,"cut 0 deg: n, mean, R, Rayleigh p, length-weighted p","72, N15.8°E, 0.40, 0.0000, 0.0003"
+East,"cut 10 deg: n, mean, R, Rayleigh p, length-weighted p","51, N7.0°E, 0.32, 0.0006, 0.0140"
+East,"cut 15 deg: n, mean, R, Rayleigh p, length-weighted p","45, N8.3°E, 0.29, 0.0019, 0.0486"
+East,"cut 20 deg: n, mean, R, Rayleigh p, length-weighted p","36, N3.4°E, 0.24, 0.0190, 0.1970"

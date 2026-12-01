@@ -1,0 +1,57 @@
+quantity,value
+West n,51
+West total length m,5854
+West median length m,103
+West median midpoint distance to polygon axis m,127
+West axial mean,N62.3W
+West axial mean deg,117.7
+West R,0.231
+West 95% interval of mean,N89.6E to N29.9W
+West Rayleigh p (counts),0.0536
+West length-weighted R vs uniform p,0.0904
+West mean measured clockwise from Y deg (95%),92 (64 to 124)
+West mean minus Y signed deg (95%),-88.0 (-116 to -56)
+West traces per formation,{'TMP': 51}
+"West TMP only: n, mean, R","51, N62.3W, 0.231"
+East n,72
+East total length m,10509
+East median length m,126
+East median midpoint distance to polygon axis m,232
+East axial mean,N15.8E
+East axial mean deg,15.8
+East R,0.402
+East 95% interval of mean,N4.4E to N29.3E
+East Rayleigh p (counts),0.0
+East length-weighted R vs uniform p,0.0003
+East mean measured clockwise from Y deg (95%),165 (153 to 178)
+East mean minus Y signed deg (95%),-15.4 (-27 to -2)
+East traces per formation,"{'TMP': 58, 'TMPB': 11, 'TPP': 3}"
+"East TMP only: n, mean, R","58, N15.6E, 0.492"
+West minus East mean deg (95%),-78.1 (-109 to -44)
+Watson U2 all traces (p),0.719 (0.0001)
+Watson U2 TMP only (p),0.796 (0.0001)
+West mean acute angle to stream deg (expected),49.8 (48.2)
+West p (more stream-parallel than chance),0.6778
+West fraction within 15 deg (expected),0.08 (0.14)
+East mean acute angle to stream deg (expected),21.2 (34.8)
+East p (more stream-parallel than chance),0.0001
+East fraction within 15 deg (expected),0.38 (0.25)
+"East without traces within 10 deg of stream: n, mean, R","51, N7.0E, 0.32"
+"East without 10 deg: Rayleigh p, length-weighted p","0.0006, 0.0140"
+East without 10 deg: Watson U2 vs West (p),0.544 (0.0001)
+"East without traces within 15 deg of stream: n, mean, R","45, N8.3E, 0.29"
+"East without 15 deg: Rayleigh p, length-weighted p","0.0019, 0.0486"
+East without 15 deg: Watson U2 vs West (p),0.499 (0.0001)
+"East without traces within 20 deg of stream: n, mean, R","36, N3.4E, 0.24"
+"East without 20 deg: Rayleigh p, length-weighted p","0.0190, 0.1970"
+East without 20 deg: Watson U2 vs West (p),0.384 (0.0009)
+West distance within which 90% of trace length lies m,318
+West polygon area per formation %,"{'TMP': 91.8, 'TPP': 8.2}"
+"West sheet faults within 250 m: mean, pieces, length km","N14.8E, 6, 3.9"
+West doubtful sheet-fault lines within 250 m,0
+West mean minus sheet faults signed deg (95%),-77.1 (-105 to -45)
+East distance within which 90% of trace length lies m,423
+East polygon area per formation %,"{'TMP': 79.2, 'TMPB': 15.8, 'TPP': 5.0}"
+"East sheet faults within 250 m: mean, pieces, length km","N22.9E, 5, 5.4"
+East doubtful sheet-fault lines within 250 m,0
+East mean minus sheet faults signed deg (95%),-7.1 (-19 to 6)

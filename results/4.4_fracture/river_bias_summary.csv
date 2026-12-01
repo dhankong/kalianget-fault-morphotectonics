@@ -1,0 +1,5 @@
+subset,n,mean_dang,expected_random,p_more_parallel,frac_le15,exp_frac_le15
+West,51,49.8,48.2,0.6779,0.08,0.14
+East,72,21.2,34.8,0.0,0.38,0.25
+East_dist<=25m,64,21.5,35.3,0.0,0.36,0.25
+West_dist<=25m,30,51.1,48.0,0.7545,0.07,0.13
