@@ -1,0 +1,1 @@
+Fracture_data_complete_West_East.csv: one row per trace (zone, id, strike_deg, path_length_m, dist_core_m, ...). Fracture_vertices_West_East.csv: trace vertices in UTM 49S (uid, vertex, E, N). fracture_vs_channel.csv: azimuth of the nearest stream per trace (chan_az) and angle between trace and stream (dang).
